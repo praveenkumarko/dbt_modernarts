@@ -1,0 +1,9 @@
+version : 2
+
+sources : 
+  - name : MODERNARTS
+    database: MODERNARTS
+    schema: LANDING
+    
+    tables : 
+      - name : ARTISTS
